@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Land Property Application
 
 A React Native mobile application for browsing and managing real estate properties, with a Spring Boot backend.
@@ -201,3 +202,7 @@ node test_api.js
 ## License
 
 This project is licensed under the MIT License. 
+=======
+# React_Native_Mobile_App_Frontend-Land-
+A cross-platform mobile application built with React Native (frontend) and Spring Boot (backend). The app provides features for managing land-related activities, including property listings, user authentication, and data storage with a secure and scalable backend.
+>>>>>>> f1472b441a0199f18363351a16fbb7918ce3a794
